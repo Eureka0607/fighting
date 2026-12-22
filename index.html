@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#050914" />
+<title>PROJECT: ORBITAL DOMINION</title>
+</head>
+<body>
+<div id="app">
+  <div id="hud" class="hidden">
+    <div class="topline"><div class="brand">OD / FLEET COMMAND <span>TACTICAL LINK 07</span></div><div class="mission">OPERATION: IRON VEIL <b id="phase">ENGAGE HOSTILE FLEET</b></div><div class="status">HULL <b id="hull">100</b>%　SHIELD <b id="shield">100</b>%</div></div>
+    <div class="left-panel"><div class="panel-title">FLIGHT SYSTEMS</div><div>SPEED <b id="speed">240</b> km/s</div><div>POWER <b id="power">BALANCED</b></div><div>WEAPON <b id="weapon">PULSE CANNON</b></div><div>MISSILES <b id="missiles">12</b></div></div>
+    <div class="right-panel"><div class="panel-title">TACTICAL RADAR</div><canvas id="radar" width="180" height="180"></canvas><div>HOSTILES <b id="hostiles">0</b>　ALLIES <b>12</b></div></div>
+    <div class="target-info" id="targetInfo">NO TARGET ACQUIRED</div>
+    <div class="reticle"><i></i><i></i><i></i><i></i><b></b></div>
+    <div class="bottomline"><span>WASD / MOUSE · FLIGHT</span><span>SPACE · FIRE　 R · MISSILE　 SHIFT · BOOST　 F · POWER MODE</span><span>ESC · PAUSE</span></div>
+    <div id="alert"></div>
+  </div>
+  <section id="overlay" class="overlay">
+    <div class="menu-card">
+      <div class="eyebrow">DEEP SPACE COMBAT SIMULATION / BUILD 0.1</div>
+      <h1>ORBITAL<br><em>DOMINION</em></h1>
+      <p class="tagline">THE LAST LIGHT OF HUMANITY.</p>
+      <div class="briefing"><b>OPERATION IRON VEIL</b><p>敵性艦隊が第七コロニー軌道へ侵入。味方艦隊と合流し、敵戦闘機部隊を撃破せよ。大型巡洋艦の砲撃に注意。</p></div>
+      <div class="menu-actions"><button id="launch">LAUNCH MISSION <span>▶</span></button><button id="cinematic">PLAY CINEMATIC</button></div>
+      <div class="controls-note">WASD: 操縦　マウス: 視点 / 照準　SPACE: 主砲　R: ミサイル　SHIFT: ブースト　F: 電力配分</div>
+      <div class="footnote">PC PROTOTYPE · THREE.JS · ORIGINAL SCI-FI UNIVERSE</div>
+    </div>
+  </section>
+  <div id="crossfade"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
